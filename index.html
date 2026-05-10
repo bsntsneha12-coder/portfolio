@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratus Karki Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            line-height:1.6;
+        }
+
+        header{
+            background:#1e293b;
+            padding:20px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        header h1{
+            color:#38bdf8;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        .hero{
+            height:90vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        .hero h2{
+            font-size:50px;
+            color:#38bdf8;
+        }
+
+        .hero p{
+            max-width:700px;
+            margin-top:20px;
+            font-size:20px;
+        }
+
+        .btn{
+            margin-top:25px;
+            padding:12px 25px;
+            background:#38bdf8;
+            color:black;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+        }
+
+        section{
+            padding:60px 50px;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:40px;
+            font-size:35px;
+            color:#38bdf8;
+        }
+
+        .about{
+            max-width:900px;
+            margin:auto;
+            text-align:center;
+            font-size:18px;
+        }
+
+        .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .project-card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:12px;
+            transition:0.3s;
+        }
+
+        .project-card:hover{
+            transform:translateY(-5px);
+        }
+
+        .project-card h3{
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        .skills{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:15px;
+        }
+
+        .skill{
+            background:#1e293b;
+            padding:12px 20px;
+            border-radius:8px;
+        }
+
+        .contact{
+            text-align:center;
+        }
+
+        footer{
+            background:#1e293b;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pratus Karki</h1>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Hello, I'm Pratus Karki</h2>
+
+        <p>
+            A Bachelor Student and passionate Backend Developer.
+            I love building web applications, solving problems,
+            and creating efficient backend systems.
+        </p>
+
+        <a href="#projects" class="btn">View Projects</a>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+            <p>
+                I am currently pursuing my Bachelor's degree and
+                have a strong interest in backend development and software engineering.
+                I enjoy learning new technologies and building real-world projects.
+                My goal is to become a skilled full-stack developer and contribute
+                to innovative software solutions.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    Developed a Java-based application to manage
+                    student records, marks, and attendance.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>E-Commerce Backend API</h3>
+                <p>
+                    Created REST APIs for product management,
+                    authentication, and order processing.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    Designed and developed a responsive personal
+                    portfolio website using HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Library Management System</h3>
+                <p>
+                    Built a system for issuing and returning books
+                    with database integration.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Java</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Backend Development</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact">
+            <p>Email: pratuskarki489@gmail.com</p>
+            <p>Feel free to connect with me for collaboration and projects.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Pratus Karki | Portfolio Website</p>
+    </footer>
+
+</body>
+</html>
